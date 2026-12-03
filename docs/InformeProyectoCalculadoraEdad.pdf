@@ -1,0 +1,184 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 15 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 1106 >>
+stream
+BT /F2 15 Tf 0.07 0.09 0.15 rg 134.3 651.89 Td (Actividad 1: Revision Integral \(Python & C++\)) Tj ET
+BT /F1 12 Tf 0.25 0.28 0.35 rg 212.62 623.89 Td (Proyecto CALCULADORAEDAD) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 201.78 579.89 Td (Santino Laudati - 5to Anio 3ra Division) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 183.13 561.89 Td (E.E.S.T. N.o 1 "Eduardo Ader" - Vicente Lopez) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 157.23 543.89 Td (Laboratorio de Programacion \(LPR\) - 5to 3ra Grupos A-B) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 109.98 525.89 Td (Docentes: Prof. Mansilla Munoz York Elias y Prof. Yamil De Jesus Ganduglia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 251.66 507.89 Td (Ciclo Lectivo 2026) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 151.07 489.89 Td (Cuenta de GitHub: SantinoLaudati \(santilaudati@gmail.com\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 140.95 465.89 Td (Repositorio: ) Tj ET
+BT /F1 11 Tf 0.11 0.31 0.85 rg 202.99 465.89 Td (https://github.com/SantinoLaudati/calculadoraedad) Tj ET
+0.11 0.31 0.85 RG 0.6 w 202.99 463.89 m 454.34 463.89 l S
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [202.99 462.89 454.34 476.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/calculadoraedad) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R /Annots [8 0 R] >>
+endobj
+10 0 obj
+<< /Length 5635 >>
+stream
+BT /F2 12 Tf 0.07 0.09 0.15 rg 261.8 763.89 Td (Introduccion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 743.89 Td (El presente informe documenta la resolucion de la Actividad 1 de Laboratorio de) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 727.39 Td (Programacion, orientada al repaso de estructuras logicas y algoritmos implementando un) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 710.89 Td (mismo problema en dos lenguajes: Python \(interpretado de alto nivel\) y C++ \(compilado y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 694.39 Td (estructurado de bajo nivel\).) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 673.89 Td (El programa calcula la edad exacta de una persona tomando como fecha de referencia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 657.39 Td (el 8 de julio de 2026 e implementa un filtro de consistencia para verificar anios bisiestos,) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 640.89 Td (dias de cada mes, entradas no numericas y fechas posteriores a la actual.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 267.88 614.39 Td (Desarrollo) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 588.39 Td (Estructura de carpetas del proyecto) Tj ET
+0.96 0.97 0.99 rg 0.80 0.84 0.89 RG 0.7 w 72 448.89 451.28 126.5 re B
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 561.39 Td (calculadoraedad/) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 548.89 Td (|-- .gitignore) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 536.39 Td (|-- LICENSE) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 523.89 Td (|-- README.md) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 511.39 Td (|-- docs/InformeProyectoCalculadoraEdad.pdf) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 498.89 Td (|-- docs/manuales/manual_programador_v1.0.0.\(md|pdf\)) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 486.39 Td (|-- proyecto_cpp/main.cpp) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 473.89 Td (|-- proyecto_python/main.py) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 80 461.39 Td (-- capturas/) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 432.89 Td (Algoritmo y filtro de consistencia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 415.89 Td (La funcion esBisiesto\(anio\) devuelve verdadero cuando el anio es divisible por 4 y no) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 399.39 Td (por 100, o cuando es divisible por 400. Luego, esFechaValida\(d, m, a\) restringe el anio entre) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 382.89 Td (1900 y 2026, valida meses \(1-12\), dias \(1-31\), meses de 30 dias y el caso especial de) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 366.39 Td (febrero segun sea bisiesto o no.) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 345.89 Td (Ademas del esqueleto base, se incorporo el control cin.fail\(\) en C++ \(equivalente a) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 329.39 Td (try/except ValueError en Python\) y una verificacion de fecha futura \(edad < 0\) para impedir) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 312.89 Td (edades negativas.) Tj ET
+BT /F3 10 Tf 0.07 0.09 0.15 rg 72 292.39 Td (Tabla 1. Comparacion tecnica entre C++ y Python.) Tj ET
+0.93 0.95 0.98 rg 72 259.39 451.28 21 re f
+0.3 0.35 0.4 RG 0.6 w 72 280.39 m 523.28 280.39 l S
+BT /F2 9.5 Tf 0.07 0.09 0.15 rg 77 266.39 Td (Aspecto) Tj ET
+BT /F2 9.5 Tf 0.07 0.09 0.15 rg 185.31 266.39 Td (C++) Tj ET
+BT /F2 9.5 Tf 0.07 0.09 0.15 rg 356.79 266.39 Td (Python) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 259.39 m 523.28 259.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 259.39 m 523.28 259.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 245.39 Td (Ejecucion) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 185.31 245.39 Td (Compilado con g++ a ejecutable .exe) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 356.79 245.39 Td (Interpretado linea por linea) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 238.39 m 523.28 238.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 238.39 m 523.28 238.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 224.39 Td (Tipos de datos) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 185.31 224.39 Td (Explicitos \(int, bool\)) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 356.79 224.39 Td (Dinamicos con conversion int\(input\(\)\)) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 217.39 m 523.28 217.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 217.39 m 523.28 217.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 203.39 Td (Operadores logicos) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 185.31 203.39 Td (&&, ||, !) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 356.79 203.39 Td (and, or, not) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 196.39 m 523.28 196.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 196.39 m 523.28 196.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 182.39 Td (Entrada invalida) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 185.31 182.39 Td (Verificacion cin.fail\(\)) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 356.79 182.39 Td (Excepcion ValueError) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 175.39 m 523.28 175.39 l S
+BT /F3 10 Tf 0.07 0.09 0.15 rg 72 161.39 Td (Tabla 2. Casos de prueba disenados para el algoritmo.) Tj ET
+0.93 0.95 0.98 rg 72 128.39 451.28 21 re f
+0.3 0.35 0.4 RG 0.6 w 72 149.39 m 523.28 149.39 l S
+BT /F2 9.5 Tf 0.07 0.09 0.15 rg 77 135.39 Td (Entrada \(d m a\)) Tj ET
+BT /F2 9.5 Tf 0.07 0.09 0.15 rg 234.95 135.39 Td (Resultado esperado) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 128.39 m 523.28 128.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 128.39 m 523.28 128.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 114.39 Td (15 3 2008) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 234.95 114.39 Td (18 anios \(ya cumplio en 2026\)) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 107.39 m 523.28 107.39 l S
+0.3 0.35 0.4 RG 0.6 w 72 107.39 m 523.28 107.39 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 93.39 Td (9 7 2008) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 234.95 93.39 Td (17 anios \(cumple al dia siguiente del 8/7/2026\)) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 86.39 m 523.28 86.39 l S
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (2) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 10 0 R  >>
+endobj
+12 0 obj
+<< /Length 2017 >>
+stream
+0.3 0.35 0.4 RG 0.6 w 72 773.89 m 523.28 773.89 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 759.89 Td (29 2 2024) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 234.95 759.89 Td (2 anios \(anio bisiesto valido\)) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 752.89 m 523.28 752.89 l S
+0.3 0.35 0.4 RG 0.6 w 72 752.89 m 523.28 752.89 l S
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 77 738.89 Td (29 2 2023 / 31 4 2000) Tj ET
+BT /F1 9.5 Tf 0.07 0.09 0.15 rg 234.95 738.89 Td (Rechazada por el filtro de consistencia) Tj ET
+0.75 0.78 0.82 RG 0.5 w 72 731.89 m 523.28 731.89 l S
+BT /F2 12 Tf 0.07 0.09 0.15 rg 265.4 711.89 Td (Conclusion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 691.89 Td (Implementar el mismo algoritmo en Python y C++ demostro que el razonamiento logico) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 675.39 Td (es independiente del lenguaje. El filtro de consistencia evita operar con fechas inexistentes) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 658.89 Td (y asegura la calidad de los datos de entrada.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 262.78 632.39 Td (Referencias) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 612.39 Td (American Psychological Association. \(2020\). Publication manual of the American Psychological) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 596.39 Td (Association \(7.a ed.\). ) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 196.38 596.39 Td (https://doi.org/10.1037/0000165-000) Tj ET
+0.11 0.31 0.85 RG 0.5 w 196.38 594.89 m 366.69 594.89 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 576.39 Td (Laudati, S. \(2026\). calculadoraedad [Repositorio de codigo fuente]. GitHub.) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 94 560.39 Td (https://github.com/SantinoLaudati/calculadoraedad) Tj ET
+0.11 0.31 0.85 RG 0.5 w 94 558.89 m 333.93 558.89 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 540.39 Td (Mansilla Munoz, Y. E. \(2026\). Actividad 1: De revision integral \(Python & C++\) [Material de) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 524.39 Td (clase]. E.E.S.T. N.o 1 Eduardo Ader.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (3) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [196.38 594.39 366.69 607.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1037/0000165-000) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [94 558.39 333.93 571.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/calculadoraedad) >> >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 12 0 R /Annots [13 0 R 14 0 R] >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000232 00000 n 
+0000000334 00000 n 
+0000000439 00000 n 
+0000000534 00000 n 
+0000001692 00000 n 
+0000001867 00000 n 
+0000002046 00000 n 
+0000007734 00000 n 
+0000007900 00000 n 
+0000009970 00000 n 
+0000010132 00000 n 
+0000010304 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+10493
+%%EOF

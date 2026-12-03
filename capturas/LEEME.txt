@@ -1,0 +1,3 @@
+Capturas requeridas para la Actividad 1 (ejecutar en PC con g++/Python o en OnlineGDB):
+- ejecucion_cpp.png: Compilacion y ejecucion de proyecto_cpp/main.cpp (fecha valida e invalida).
+- ejecucion_python.png: Ejecucion de proyecto_python/main.py (fecha valida e invalida).
